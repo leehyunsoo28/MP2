@@ -1,0 +1,65 @@
+/* reset */
+html,body { height:100%; }
+body,div,p,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,form,fieldset,button,input { margin:0; padding:0; }
+h1,h2,h3,h4 { font-size:12px; }
+ul,li,ol { list-style:none; }
+img,fieldset,iframe { border:0; }
+img { vertical-align:top; }
+table { border-collapse:collapse; }
+* { margin: 0; padding: 0; }
+
+
+/* base */
+body {
+	font-family: "Noto Sans KR";
+	font-size: 16px;
+	font-weight: 300px;
+	color: #333; 
+	background-color: black; 
+	position: relative;
+}
+/* 폰트 불러오기 */
+@font-face { font-family:'Hurricane'; src: url('../font/Hurricane.ttf') format('woff'); }
+@font-face { font-family:'bodoni'; src: url('../font/bodoni.woff') format('woff'); }
+@font-face { font-family:'blacksword'; src: url('../font/blacksword.woff') format('woff'); }
+
+
+/* 레이아웃 */
+#AboutMe { position: absolute; left: 0; top: 0; width: 100%; z-index: 1000; height: 100%; background-color: #D6D2CB; }
+#AboutMe .inner { position: relative; left: 0; margin: 0 auto; /*width: 1680px; height: 52px; border: 2px solid white;*/ }
+
+#AboutMe .inner h2 { padding-top: 40px; font-size: 50px; color: black; padding-left: 90px; }
+
+/* 스킬 */
+.skills { display: flex; gap: 80px; }
+.skills h3 { font-size: 40px; padding-top: 20px; padding-left: 150px; width: 120px; flex-shrink: 0; }
+.skills_content { flex: 1; padding-top: 30px;} 
+.skills_group { 
+    display: grid; grid-template-columns: 150px 1fr; align-items: center; 
+    padding: 20px 0; border-bottom: 1px solid #ccc;
+    width: 600px;
+}
+.skills_group h4 { font-size: 20px; font-weight: normal; }
+.skills_group ul { display: flex; align-items: center; gap: 40px; list-style: none; padding: 0; }
+.skills_group ul li { font-size: 14px; }
+
+.ValueHoals h3 { font-size: 40px; padding-top: 40px; padding-left: 150px; }
+.ValueHoals p { font-size: 20px; padding-top: 20px; padding-left: 347px; line-height: 2; }
+
+
+
+.DP h3 { font-size: 40px; padding-top: 40px; padding-left: 150px; }
+.DP p { font-size: 20px; padding-top: 20px; padding-left: 347px; line-height: 2; }
+
+
+
+
+
+
+
+
+
+
+
+
+
