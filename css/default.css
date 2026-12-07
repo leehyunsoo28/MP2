@@ -23,8 +23,8 @@ a { text-decoration:none; color: white; } /* a테그 밑줄 없애기 */
 @font-face { font-family:'Hurricane'; src: url('../font/Hurricane.ttf') format('woff'); }
 @font-face { font-family:'bodoni'; src: url('../font/bodoni.woff') format('woff'); }
 @font-face { font-family:'blacksword'; src: url('../font/blacksword.woff') format('woff'); }
-@font-face { font-family:'inika-bold'; src: url('../font/Inika-bold.ttf') format('woff'); }
-@font-face { font-family:'inika-regular'; src: url('../font/Inika-regular.ttf') format('woff'); }
+@font-face { font-family:'inika-bold'; src: url('../font/Inika-Bold.ttf') format('woff'); }
+@font-face { font-family:'inika-regular'; src: url('../font/Inika-Regular.ttf') format('woff'); }
 
 
 /* 레이아웃 */
